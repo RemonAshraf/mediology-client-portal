@@ -46,3 +46,16 @@ wp-config.php
 # Note: If you wish to whitelist themes,
 # uncomment the next line
 #/wp-content/themes
+
+# Local secrets and private data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sql
+*.log
+wp-config.php
+node_modules/
+vendor/
+.DS_Store
